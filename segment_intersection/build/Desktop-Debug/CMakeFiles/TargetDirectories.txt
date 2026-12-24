@@ -1,0 +1,5 @@
+/home/pasha/comp_geom/segment_intersection_wsl/build/Desktop-Debug/CMakeFiles/segment_intersection.dir
+/home/pasha/comp_geom/segment_intersection_wsl/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/pasha/comp_geom/segment_intersection_wsl/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/pasha/comp_geom/segment_intersection_wsl/build/Desktop-Debug/CMakeFiles/segment_intersection_autogen_timestamp_deps.dir
+/home/pasha/comp_geom/segment_intersection_wsl/build/Desktop-Debug/CMakeFiles/segment_intersection_autogen.dir

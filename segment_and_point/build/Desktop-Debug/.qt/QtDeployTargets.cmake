@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_segment_and_point_FILE /home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/segment_and_point)
+set(__QT_DEPLOY_TARGET_segment_and_point_TYPE EXECUTABLE)

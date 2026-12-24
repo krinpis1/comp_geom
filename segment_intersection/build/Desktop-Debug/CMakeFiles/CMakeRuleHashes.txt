@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+5eaf9f7ac4fb4e5f04967f5c3c6fabf8 CMakeFiles/segment_intersection_autogen
+5eaf9f7ac4fb4e5f04967f5c3c6fabf8 CMakeFiles/segment_intersection_autogen_timestamp_deps
+c8d2781c0f137ae414398289a1534d97 segment_intersection_autogen/timestamp

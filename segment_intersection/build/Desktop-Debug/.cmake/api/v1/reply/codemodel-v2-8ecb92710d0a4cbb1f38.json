@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "segment_intersection",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "segment_intersection::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-segment_intersection-Debug-e521ec36fa9282539743.json",
+					"name" : "segment_intersection",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "segment_intersection_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-segment_intersection_autogen-Debug-230b733802d61a7ba7a7.json",
+					"name" : "segment_intersection_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "segment_intersection_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-segment_intersection_autogen_timestamp_deps-Debug-17ae56492a8911d411f9.json",
+					"name" : "segment_intersection_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/pasha/comp_geom/segment_intersection_wsl/build/Desktop-Debug",
+		"source" : "/home/pasha/comp_geom/segment_intersection_wsl"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

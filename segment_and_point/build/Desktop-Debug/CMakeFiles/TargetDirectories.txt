@@ -1,0 +1,5 @@
+/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/CMakeFiles/segment_and_point.dir
+/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/CMakeFiles/edit_cache.dir
+/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/CMakeFiles/rebuild_cache.dir
+/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/CMakeFiles/segment_and_point_autogen_timestamp_deps.dir
+/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/CMakeFiles/segment_and_point_autogen.dir

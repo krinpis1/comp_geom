@@ -1,0 +1,10 @@
+# ninja log v5
+2	297	1797624579230633095	segment_and_point_autogen/timestamp	ac87744ebb9eb313
+2	297	1797624579230633095	segment_and_point_autogen/mocs_compilation.cpp	ac87744ebb9eb313
+2	297	1797624579230633095	/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/segment_and_point_autogen/timestamp	ac87744ebb9eb313
+2	297	1797624579230633095	/home/pasha/comp_geom/segment_and_point_project/build/Desktop-Debug/segment_and_point_autogen/mocs_compilation.cpp	ac87744ebb9eb313
+298	1513	1797624580447070159	CMakeFiles/segment_and_point.dir/segment_and_point_autogen/mocs_compilation.cpp.o	d62bc6e67e8a5f73
+298	1525	1797624580458959499	CMakeFiles/segment_and_point.dir/main.cpp.o	7326075c16adc12f
+298	1562	1797624580494627515	CMakeFiles/segment_and_point.dir/mainwindow.cpp.o	51726cdc3bcba222
+298	1647	1797624580581816000	CMakeFiles/segment_and_point.dir/drawwidget.cpp.o	6d88c6506070c5f9
+1647	1947	1797624580884195683	segment_and_point	bbc80916ed4a1f55
